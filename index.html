@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Kshitij Gupta: B.Tech CSE (AI &amp; ML) student, aspiring software developer, NCC cadet and athlete.">
+  <title>Kshitij Gupta | Developer. Cadet. Athlete.</title>
+  <!-- Fonts: Space Grotesk (display) + Inter (text), free from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== NAVBAR (sticky) ===== -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#home" class="logo">KG<span>.</span></a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#beyond">Beyond Code</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="menu-toggle" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"
+        aria-controls="site-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M4 8h16M4 16h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Kshitij Gupta · India</p>
+          <h1>
+            <span class="line">Wake. Eat.</span>
+            <span class="line"><b class="hl">Code.</b> <b class="out">Run.</b></span>
+            <span class="line">Sleep. Repeat.</span>
+          </h1>
+          <p class="lede">B.Tech CSE (AI &amp; ML) Student | Aspiring Software Developer | Athlete</p>
+          <div class="actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+          <!-- Only real facts here -->
+          <ul class="stats">
+            <li><strong>7.05</strong> CGPA</li>
+            <li><strong>2nd Year</strong> B.Tech</li>
+            <li><strong>3</strong> programming languages</li>
+            <li><strong>NCC</strong> Cadet</li>
+          </ul>
+        </div>
+        <figure class="hero-photo">
+           <img src="assets/about-portrait.jpeg" width="720" height="1280" fetchpriority="high"
+  alt="Kshitij Gupta in a beige blazer, photographed at night">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <figure class="about-photo">
+                   <img src="assets/hero-portrait.webp" width="800" height="1200" loading="lazy"
+            alt="Kshitij Gupta in a maroon shirt, photographed at night">
+        </figure>
+        <div>
+          <p class="label">01 / About Me</p>
+          <h2>The short version.</h2>
+          <p class="about-text">I'm Kshitij Gupta, a B.Tech Computer Science and Engineering student specializing in
+            Artificial Intelligence and Machine Learning at Shri Ramswaroop Memorial University (SRMU). I'm passionate
+            about programming, problem-solving, and building real-world projects.</p>
+          <p class="about-text">Currently, I'm strengthening my Data Structures and Algorithms skills using Java while
+            exploring modern technologies. Beyond coding, I'm an NCC cadet, state-level Taekwondo player, and dedicated
+            runner preparing for an ultramarathon. I believe in discipline, consistency, and constantly pushing beyond
+            limits.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="section">
+      <div class="container">
+        <p class="label">02 / Education</p>
+        <h2>Where the engineering happens.</h2>
+        <article class="card edu-card">
+          <img src="assets/srmu-campus.webp" width="1000" height="302" loading="lazy"
+  alt="Shri Ramswaroop Memorial University campus entrance">
+          <dl class="facts">
+            <div>
+              <dt>University</dt>
+              <dd>Shri Ramswaroop Memorial University (SRMU)</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>Bachelor of Technology (B.Tech)</dd>
+            </div>
+            <div>
+              <dt>Branch</dt>
+              <dd>Computer Science and Engineering</dd>
+            </div>
+            <div>
+              <dt>Specialization</dt>
+              <dd>Artificial Intelligence and Machine Learning (AI &amp; ML)</dd>
+            </div>
+            <div>
+              <dt>Current year</dt>
+              <dd>2nd Year</dd>
+            </div>
+            <div>
+              <dt>CGPA</dt>
+              <dd>7.05</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="label">03 / Skills</p>
+        <h2>Tools I actually use.</h2>
+        <div class="skill-grid">
+          <article class="card skill"><span class="glyph">&lt;/&gt;</span>
+            <h3>Frontend Development</h3>
+            <p>HTML5, CSS3, JavaScript</p>
+          </article>
+          <article class="card skill"><span class="glyph">{ }</span>
+            <h3>Backend Development</h3>
+            <p>Node.js</p>
+          </article>
+          <article class="card skill"><span class="glyph">&gt;_</span>
+            <h3>Programming Languages</h3>
+            <p>Python, Java, C++</p>
+          </article>
+          <article class="card skill"><span class="glyph">git</span>
+            <h3>Tools &amp; Technologies</h3>
+            <p>Git, GitHub</p>
+          </article>
+          <article class="card skill learning"><span class="glyph">DSA</span>
+            <h3>Currently Learning</h3>
+            <p>Data Structures and Algorithms (DSA) using Java</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="label">04 / Projects</p>
+        <h2>Featured project.</h2>
+        <article class="card project-card">
+          <p class="tag">Featured</p>
+          <h3>LocalLink</h3>
+          <p class="placeholder">[Project description coming soon]</p>
+          <p class="placeholder">[Tech stack coming soon]</p>
+          <div class="actions">
+            <a class="btn" href="https://github.com/KshitijG555/Locallink" target="_blank"
+              rel="noopener noreferrer">View on GitHub ↗</a>
+            <span class="btn btn-outline is-disabled" aria-disabled="true">Live Demo (link coming soon)</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== BEYOND CODE ===== -->
+    <section id="beyond" class="section">
+      <div class="container">
+        <p class="label">05 / Beyond Code</p>
+        <h2>Because debugging isn't the only thing I run.</h2>
+        <div class="paths">
+          <article class="card path">
+            <span class="num">01</span>
+            <h3>The Developer</h3>
+            <p>Programming, problem-solving and building real-world projects.</p>
+          </article>
+          <article class="card path">
+            <span class="num">02</span>
+            <h3>The Cadet</h3>
+            <p><strong>NCC Cadet.</strong> Participated in CATC Camp.</p>
+            <img class="img-ncc" src="assets/ncc-cadet.webp" width="900" height="1200" loading="lazy"
+  alt="Kshitij Gupta in NCC uniform">
+          </article>
+          <article class="card path">
+            <span class="num">03</span>
+            <h3>The Athlete</h3>
+            <p><strong>State-Level Taekwondo Player.</strong> Runner, currently preparing for an Ultramarathon.</p>
+            <img class="img-gym" src="assets/gym-training.webp" width="1200" height="675" loading="lazy"
+  alt="Kshitij Gupta taking a mirror selfie in a gym">
+          </article>
+        </div>
+
+        <article class="card log">
+          <img src="assets/strava-run.webp" width="675" height="1200" loading="lazy"
+            alt="Strava screenshot: 30.01 km, pace 7:27 per km, time 3 hours 43 minutes">
+          <div>
+            <p class="tag">Training Log</p>
+            <dl class="log-stats">
+              <div>
+                <dt>Distance</dt>
+                <dd>30.01 km</dd>
+              </div>
+              <div>
+                <dt>Pace</dt>
+                <dd>7:27 /km</dd>
+              </div>
+              <div>
+                <dt>Time</dt>
+                <dd>3h 43m</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="label">06 / Contact</p>
+          <h2>Let's talk.</h2>
+          <p class="about-text">Have an opportunity or a project idea? Send a message or use the links below.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:Kshitijg555mobi@gmail.com">Kshitijg555mobi@gmail.com</a></li>
+            <li><a href="tel:+919454017803">9454017803</a></li>
+            <li>
+              <a href="https://github.com/KshitijG555" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                GitHub ↗
+              </a>
+            </li>
+            <li><a href="#" class="is-disabled" aria-disabled="true">[LinkedIn profile link coming soon]</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" novalidate data-email="Kshitijg555mobi@gmail.com">
+          <div class="field"><label for="name">Name</label><input id="name" type="text" autocomplete="name"><span
+              class="error" id="name-error"></span></div>
+          <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><span
+              class="error" id="email-error"></span></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" rows="5"></textarea><span
+              class="error" id="message-error"></span></div>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year">2026</span> Kshitij Gupta. Wake. Eat. Code. Run. Sleep. Repeat.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
